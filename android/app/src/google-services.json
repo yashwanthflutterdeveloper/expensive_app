@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "256846127232",
+    "project_id": "espensivemanager",
+    "storage_bucket": "espensivemanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256846127232:android:7daaea64147a579f168665",
+        "android_client_info": {
+          "package_name": "com.example.espensive_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFtXV8vWz1mcNZyALdVe4fIi3tlaJTQZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

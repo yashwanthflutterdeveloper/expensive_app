@@ -1,0 +1,202 @@
+// import 'package:flutter/material.dart';
+// import 'package:get/get.dart';
+// import '../../../../widgets/costom_button.dart';
+// import '../../../../widgets/costom_text_field.dart';
+// import '../controllers/expense_controller.dart';
+// import '../controllers/category_controller.dart';
+// import 'display_date_month_year.dart';
+//
+// class AddExpensePage extends StatelessWidget {
+//   AddExpensePage({super.key});
+//
+//   final _titleController = TextEditingController();
+//   final _amountController = TextEditingController();
+//   final ExpenseController controller = Get.find();
+//   final CategoryController categoryController = Get.put(CategoryController());
+//
+//   final RxString selectedDate = DateTime.now().toString().obs;
+//   final RxString selectedPaymentType = "Offline".obs; // NEW DROPDOWN STATE
+//
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       appBar: AppBar(title: const Text("Add Expense")),
+//       body: SingleChildScrollView(
+//         padding: const EdgeInsets.all(16),
+//         child: Column(
+//           children: [
+//             WeekCalendarWidget(
+//               onDateSelected: (date) => selectedDate.value = date,
+//             ),
+//
+//           // title field
+//             const SizedBox(height: 10),
+//             Align(
+//               alignment: Alignment.topLeft,
+//               child: Text(
+//                 "Expense Title",
+//                 style: TextStyle(
+//                     color: Colors.grey,
+//                     fontWeight: FontWeight.bold,
+//                     fontSize: 20),
+//               ),
+//             ),
+//             const SizedBox(height: 10),
+//             CustomTextField(
+//               label: "Expense Title",
+//               hint: "Enter expense type",
+//               controller: _titleController,
+//               prefixIcon: Icons.title,
+//               height: 55,
+//               width: double.infinity,
+//             ),
+//
+//             // amount field
+//             const SizedBox(height: 10),
+//             Align(
+//               alignment: Alignment.topLeft,
+//               child: Text(
+//                 "Amount",
+//                 style: TextStyle(
+//                     color: Colors.grey,
+//                     fontWeight: FontWeight.bold,
+//                     fontSize: 20),
+//               ),
+//             ),
+//             const SizedBox(height: 10),
+//             CustomTextField(
+//               label: "Amount",
+//               hint: "Enter Amount",
+//               controller: _amountController,
+//               prefixIcon: Icons.currency_rupee,
+//               height: 55,
+//               width: double.infinity,
+//             ),
+//
+//             /// ✅ NEW: Payment Type Dropdown
+//             Align(
+//               alignment: Alignment.topLeft,
+//               child: Text(
+//                 "Payment Type",
+//                 style: TextStyle(
+//                     color: Colors.grey,
+//                     fontWeight: FontWeight.bold,
+//                     fontSize: 20),
+//               ),
+//             ),
+//             const SizedBox(height: 10),
+//             Obx(() {
+//               return DropdownButtonFormField<String>(
+//                 decoration: InputDecoration(
+//                   border: OutlineInputBorder(
+//                     borderRadius: BorderRadius.circular(12),
+//                   ),
+//                   contentPadding:
+//                   const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
+//                 ),
+//                 value: selectedPaymentType.value,
+//                 items: ["Online", "Offline"]
+//                     .map((type) => DropdownMenuItem(
+//                   value: type,
+//                   child: Text(type),
+//                 ))
+//                     .toList(),
+//                 onChanged: (value) {
+//                   if (value != null) selectedPaymentType.value = value;
+//                 },
+//               );
+//             }),
+//
+//             const SizedBox(height: 10),
+//
+//             //category field
+//             const SizedBox(height: 10),
+//             Align(
+//               alignment: Alignment.topLeft,
+//               child: Text(
+//                 "Expense Category",
+//                 style: TextStyle(
+//                     color: Colors.grey,
+//                     fontWeight: FontWeight.bold,
+//                     fontSize: 20),
+//               ),
+//             ),
+//             const SizedBox(height: 10),
+//
+//             /// ✅ Categories
+//             Obx(() {
+//               return Wrap(
+//                 spacing: 12,
+//                 children: [
+//                   ...categoryController.categories.map((cat) {
+//                     return ChoiceChip(
+//                       backgroundColor: Colors.white,
+//                       selectedColor: Colors.blue,
+//                       shadowColor: Colors.blue,
+//                       label: Text(cat),
+//                       selected: categoryController.selectedCategory.value == cat,
+//                       onSelected: (_) => categoryController.selectCategory(cat),
+//                     );
+//                   }).toList(),
+//                   ActionChip(
+//                     avatar: const Icon(Icons.add, size: 18),
+//                     label: const Text("Add"),
+//                     onPressed: () {
+//                       Get.dialog(
+//                         AlertDialog(
+//                           title: const Text("Add Category"),
+//                           content: TextField(
+//                             autofocus: true,
+//                             onSubmitted: (value) {
+//                               categoryController.addCategory(value);
+//                               Get.back();
+//                             },
+//                             decoration: const InputDecoration(
+//                               hintText: "Enter category name",
+//                             ),
+//                           ),
+//                           actions: [
+//                             TextButton(
+//                               onPressed: () => Get.back(),
+//                               child: const Text("Cancel"),
+//                             )
+//                           ],
+//                         ),
+//                       );
+//                     },
+//                   ),
+//                 ],
+//               );
+//             }),
+//
+//             const SizedBox(height: 10),
+//
+//
+//
+//             /// ✅ Save Button
+//             Obx(() {
+//               return CustomButton(
+//                 text: controller.isLoading.value ? "Saving..." : "ADD EXPENSE",
+//                 height: 48,
+//                 width: double.maxFinite,
+//                 textSize: 20,
+//                 onPressed: () async {
+//                   await controller.addExpense(
+//                     _titleController.text.trim(),
+//                     double.tryParse(_amountController.text.trim()) ?? 0,
+//                     categoryController.selectedCategory.value.isEmpty
+//                         ? "Other"
+//                         : categoryController.selectedCategory.value,
+//                     selectedDate.value,
+//                     selectedPaymentType.value, // ✅ NEW PARAMETER
+//                   );
+//                   Get.back();
+//                 },
+//               );
+//             }),
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }
