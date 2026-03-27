@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import 'package:intl/intl.dart';
 import '../../../widgets/costom_text_field.dart';
 import '../controllers/reminderpage_controller.dart';
+import '../../reminderdisplay/controllers/reminderdiplay_controller.dart';
 
 class AddReminderPage extends StatefulWidget {
   const AddReminderPage({super.key});
@@ -141,15 +142,18 @@ class _AddReminderPageState extends State<AddReminderPage> {
               ),
               const SizedBox(height: 100),
               ElevatedButton(
-                onPressed: () {
+                onPressed: () async {
                   if (titleController.text.isNotEmpty &&
                       amountController.text.isNotEmpty) {
-                    controller.addReminder(
+                    await controller.addReminder( // Add 'await'
                       titleController.text,
                       double.parse(amountController.text),
                       frequency,
                       selectedDate,
                     );
+                    if (Get.isRegistered<ReminderDashboardController>()) {
+                      Get.find<ReminderDashboardController>().loadReminders();
+                    }
                     Get.back(); // Go back after saving
                   }
                 },

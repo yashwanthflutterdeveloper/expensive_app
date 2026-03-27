@@ -19,7 +19,8 @@ class ReminderController extends GetxController {
       frequency: frequency,
       date: date,
     );
-    await _repo.addReminder(reminder);
     reminders.add(reminder);
+    reminders.refresh();
+    await _repo.addReminder(reminder);
   }
 }

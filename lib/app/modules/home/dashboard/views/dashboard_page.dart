@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../savings_page/widgets/expenselist_widget.dart';
 import '../../savings_page/widgets/incomelist_widget.dart';
 import '../../transactions/views/transactionlistwidget.dart';
+import 'package:get/get.dart';
 
 class DashboardPage extends StatefulWidget {
   const DashboardPage({super.key});
@@ -28,14 +29,14 @@ class _DashboardPageState extends State<DashboardPage> {
           Expanded(
             child: Container(
               decoration: BoxDecoration(
-                color: Colors.white,
+                color: context.theme.cardColor,
                 borderRadius: const BorderRadius.only(
                   topLeft: Radius.circular(30),
                   topRight: Radius.circular(30),
                 ),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.grey.withOpacity(0.3),
+                    color: Get.isDarkMode ? Colors.black.withOpacity(0.5) : Colors.grey.withOpacity(0.3),
                     spreadRadius: 2,
                     blurRadius: 10,
                   ),

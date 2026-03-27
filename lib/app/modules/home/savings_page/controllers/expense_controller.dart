@@ -39,8 +39,9 @@ class ExpenseController extends GetxController {
         paymentType: paymentType,
       );
 
-      await _repo.addExpense(expense);
       expenses.add(expense);
+      expenses.refresh();
+      await _repo.addExpense(expense);
 
       await Flushbar(
         title: "Expense Added",

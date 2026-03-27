@@ -89,11 +89,11 @@ class _CustomTextFieldState extends State<CustomTextField> {
         width: widget.width ?? double.infinity,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(20),
-          color: _defaultBorderFillColor,
+          color: Get.isDarkMode ? Colors.grey[850] : _defaultBorderFillColor,
           boxShadow: _isFocused || state != TextFieldState.normal
               ? [
             BoxShadow(
-              color: activeBorderColor.withOpacity(0.45),
+              color: activeBorderColor.withOpacity(Get.isDarkMode ? 0.8 : 0.45),
               blurRadius: 2,
               spreadRadius: 2,
             ),

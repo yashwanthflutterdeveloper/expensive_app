@@ -59,6 +59,8 @@
 // }
 
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import '../../../../app/services/settings_service.dart';
 
 class PieChartWidget extends StatelessWidget {
   final Map<String, double> data; // {"Income": 5000, "Expenses": 2000, ...}
@@ -100,7 +102,7 @@ class PieChartWidget extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(
-                  "Income: ₹${income.toStringAsFixed(2)}",
+                  "Income: ${Get.find<SettingsService>().currencySymbol.value}${income.toStringAsFixed(2)}",
                   style: const TextStyle(
                     fontWeight: FontWeight.bold,
                     fontSize: 16,
@@ -108,7 +110,7 @@ class PieChartWidget extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  "Spent: ₹${spendings.toStringAsFixed(2)}",
+                  "Spent: ${Get.find<SettingsService>().currencySymbol.value}${spendings.toStringAsFixed(2)}",
                   style: const TextStyle(
                     fontWeight: FontWeight.bold,
                     fontSize: 14,
@@ -116,16 +118,17 @@ class PieChartWidget extends StatelessWidget {
                   ),
                 ),
                 Container(
-                  color: Colors.black,
-                  width: 150,
-
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  decoration: BoxDecoration(
+                    color: Colors.black54,
+                    borderRadius: BorderRadius.circular(8),
+                  ),
                   child: Text(
-                    "Balance: ₹${remainingBalance.toStringAsFixed(2)}",
+                    "Balance: ${Get.find<SettingsService>().currencySymbol.value}${remainingBalance.toStringAsFixed(2)}",
                     style: const TextStyle(
                       fontWeight: FontWeight.bold,
                       fontSize: 16,
                       color: Colors.white,
-                      backgroundColor: Colors.black,
                     ),
                   ),
                 ),

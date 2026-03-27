@@ -18,6 +18,9 @@ class TopDashboardController extends GetxController {
   void onInit() {
     super.onInit();
 
+    // Initialize cards immediately to prevent RangeError when accessed.
+    _updateCards();
+
     // Load data
     incomeController.loadIncomes();
     expenseController.loadExpenses();

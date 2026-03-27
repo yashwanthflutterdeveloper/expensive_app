@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 class GoalsPage extends StatelessWidget {
-  final GoalsDisplayController controller = Get.find();
+  final GoalsDisplayController controller = Get.isRegistered<GoalsDisplayController>() ? Get.find() : Get.put(GoalsDisplayController());
 
   GoalsPage({super.key});
 
@@ -32,14 +32,14 @@ class GoalsPage extends StatelessWidget {
 
               return Container(
                 decoration: BoxDecoration(
-                  color: Colors.white,
+                  color: context.theme.cardColor,
                   borderRadius: const BorderRadius.only(
                     topLeft: Radius.circular(30),
                     topRight: Radius.circular(30),
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.grey.withOpacity(0.3),
+                      color: Get.isDarkMode ? Colors.black.withOpacity(0.5) : Colors.grey.withOpacity(0.3),
                       spreadRadius: 2,
                       blurRadius: 10,
                     ),

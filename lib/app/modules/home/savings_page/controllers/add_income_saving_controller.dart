@@ -40,8 +40,9 @@ class IncomeController extends GetxController {
         date: dateTime,
       );
 
-      await _repo.addIncome(income);
       incomes.add(income);
+      incomes.refresh();
+      await _repo.addIncome(income);
 
       await Flushbar(
         flushbarPosition: FlushbarPosition.TOP,

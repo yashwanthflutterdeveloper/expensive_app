@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../models/middle_dashboard_model.dart';
 
 class MiddleDashboardCardWidget extends StatelessWidget {
@@ -20,39 +21,43 @@ class MiddleDashboardCardWidget extends StatelessWidget {
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 300),
         width: 140,
-        height: 50,
-        margin: const EdgeInsets.symmetric(horizontal: 3,vertical: 10),
+        height: 55,
+        margin: const EdgeInsets.symmetric(horizontal: 4, vertical: 12),
         decoration: BoxDecoration(
-          color: isSelected ? Colors.blueAccent : Colors.white,
-          borderRadius: BorderRadius.circular(20),
+          color: isSelected 
+              ? (Get.isDarkMode ? Colors.blueAccent.withOpacity(0.2) : Colors.black) 
+              : context.theme.cardColor,
+          borderRadius: BorderRadius.circular(30),
           border: Border.all(
-            color: isSelected ? Colors.blueAccent : Colors.grey.shade300,
-            width: 2,
+            color: isSelected 
+                ? (Get.isDarkMode ? Colors.blueAccent : Colors.black) 
+                : (Get.isDarkMode ? Colors.white12 : Colors.grey.shade200),
+            width: isSelected ? 1.5 : 1.0,
           ),
-          boxShadow: [
-            if (isSelected)
-              BoxShadow(
-                color: Colors.blueAccent.withOpacity(1),
-                blurRadius: 10,
-                offset: const Offset(0, 2),
-              ),
-          ],
+          boxShadow: isSelected && !Get.isDarkMode ? [
+            BoxShadow(color: Colors.black12, blurRadius: 8, offset: const Offset(0, 4))
+          ] : [],
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(
               card.icon,
-              size: 26,
-              color: Colors.grey.shade400,
+              size: 22, // slightly smaller, cleaner look
+              color: isSelected 
+                  ? (Get.isDarkMode ? Colors.blueAccent : Colors.white)
+                  : (Get.isDarkMode ? Colors.white54 : Colors.black54),
             ),
             const SizedBox(width: 8),
             Text(
               card.name,
               style: TextStyle(
                 fontSize: 15,
-                fontWeight: FontWeight.w600,
-                color: isSelected ? Colors.white : Colors.black,
+                fontWeight: isSelected ? FontWeight.w700 : FontWeight.w500,
+                letterSpacing: 0.3,
+                color: isSelected 
+                    ? (Get.isDarkMode ? Colors.blueAccent : Colors.white) 
+                    : (Get.isDarkMode ? Colors.white70 : Colors.black87),
               ),
             ),
           ],

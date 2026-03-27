@@ -11,9 +11,9 @@ import '../../home/goals/controllers/addgoals_controller.dart';
 class ReminderDashboardController extends GetxController {
   final ReminderDisplayRepository _repo = ReminderDisplayRepository();
 
-  final IncomeController incomeController = Get.find();
-  final ExpenseController expenseController = Get.find();
-  final GoalController goalController = Get.find();
+  final IncomeController incomeController = Get.isRegistered<IncomeController>() ? Get.find<IncomeController>() : Get.put(IncomeController());
+  final ExpenseController expenseController = Get.isRegistered<ExpenseController>() ? Get.find<ExpenseController>() : Get.put(ExpenseController());
+  final GoalController goalController = Get.isRegistered<GoalController>() ? Get.find<GoalController>() : Get.put(GoalController());
 
   var reminders = <ReminderDisplayModel>[].obs;
   var isLoading = false.obs;

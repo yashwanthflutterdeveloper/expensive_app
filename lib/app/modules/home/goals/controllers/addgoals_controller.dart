@@ -37,9 +37,10 @@ class GoalController extends GetxController {
           isIncome: true,
         ),
       );
-      await _repo.addGoal(goal);
       goals.add(goal);
-      goals.refresh(); // ✅ Triggers Obx rebuild
+      goals.refresh(); // ✅ Triggers Obx rebuild immediately
+
+      await _repo.addGoal(goal);
     } finally {
       isLoading.value = false;
     }

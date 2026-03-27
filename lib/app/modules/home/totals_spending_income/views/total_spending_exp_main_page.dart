@@ -20,7 +20,7 @@ class DashboardDetailPage extends StatelessWidget {
     final RxString selectedDate = DateTime.now().toIso8601String().obs;
 
     return Scaffold(
-      backgroundColor: const Color(0XFFF5F6F7),
+      backgroundColor: context.theme.scaffoldBackgroundColor,
       appBar: AppBar(title: Text(title)),
       body: SingleChildScrollView(
         child: Column(
@@ -67,9 +67,9 @@ class DashboardDetailPage extends StatelessWidget {
 
             /// ======== Tabs Section ========
             Container(
-              decoration: const BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.only(
+              decoration: BoxDecoration(
+                color: context.theme.cardColor,
+                borderRadius: const BorderRadius.only(
                   topLeft: Radius.circular(40),
                   topRight: Radius.circular(40),
                 ),

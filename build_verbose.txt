@@ -1,0 +1,258 @@
+[ +281 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +3 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[   +5 ms] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +1 ms] executing: [D:\flutter_windows_3.35.2-stable\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +188 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-02-18 13:54:59 -0800
+[  +17 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +5 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +55 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[  +62 ms] Skipping pub get: version match.
+[  +82 ms] Found plugin shared_preferences at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.5\
+[   +4 ms] Found plugin shared_preferences_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +7 ms] Found plugin path_provider_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +7 ms] Found plugin shared_preferences_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +4 ms] Found plugin shared_preferences_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +4 ms] Found plugin path_provider_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +4 ms] Found plugin shared_preferences_foundation at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +3 ms] Found plugin shared_preferences_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\
+[   +4 ms] Found plugin google_sign_in at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +2 ms] Found plugin google_sign_in_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.3\
+[   +9 ms] Found plugin google_sign_in_ios at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.3.0\
+[   +2 ms] Found plugin google_sign_in_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.10\
+[  +17 ms] Found plugin firebase_storage at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-13.2.0\
+[   +3 ms] Found plugin firebase_storage_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage_web-3.11.4\
+[   +3 ms] Found plugin firebase_core at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.6.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.5.1\
+[   +5 ms] Found plugin firebase_database at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database-12.2.0\
+[   +1 ms] Found plugin firebase_database_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database_web-0.2.7+5\
+[   +3 ms] Found plugin firebase_auth at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.3.0\
+[   +2 ms] Found plugin firebase_auth_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.4\
+[   +3 ms] Found plugin cloud_firestore at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-6.2.0\
+[   +1 ms] Found plugin cloud_firestore_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore_web-5.2.0\
+[  +59 ms] Found plugin shared_preferences at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.5\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +2 ms] Found plugin path_provider_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +5 ms] Found plugin shared_preferences_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +3 ms] Found plugin shared_preferences_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin shared_preferences_foundation at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +1 ms] Found plugin shared_preferences_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\
+[   +2 ms] Found plugin google_sign_in at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +1 ms] Found plugin google_sign_in_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.3\
+[   +6 ms] Found plugin google_sign_in_ios at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.3.0\
+[   +1 ms] Found plugin google_sign_in_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.10\
+[  +11 ms] Found plugin firebase_storage at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-13.2.0\
+[   +3 ms] Found plugin firebase_storage_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage_web-3.11.4\
+[   +3 ms] Found plugin firebase_core at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.6.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.5.1\
+[   +4 ms] Found plugin firebase_database at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database-12.2.0\
+[   +1 ms] Found plugin firebase_database_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database_web-0.2.7+5\
+[   +3 ms] Found plugin firebase_auth at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.3.0\
+[   +1 ms] Found plugin firebase_auth_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.4\
+[   +2 ms] Found plugin cloud_firestore at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-6.2.0\
+[   +1 ms] Found plugin cloud_firestore_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore_web-5.2.0\
+[  +13 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +36 ms] Found plugin shared_preferences at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences-2.5.5\
+[   +1 ms] Found plugin shared_preferences_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_windows-2.4.1\
+[   +3 ms] Found plugin path_provider_windows at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_windows-2.3.0\
+[   +4 ms] Found plugin shared_preferences_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_web-2.4.3\
+[   +2 ms] Found plugin shared_preferences_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_linux-2.4.1\
+[   +1 ms] Found plugin path_provider_linux at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_linux-2.2.1\
+[   +2 ms] Found plugin shared_preferences_foundation at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_foundation-2.5.6\
+[   +1 ms] Found plugin shared_preferences_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.23\
+[   +2 ms] Found plugin google_sign_in at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in-7.2.0\
+[   +1 ms] Found plugin google_sign_in_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_web-1.1.3\
+[   +4 ms] Found plugin google_sign_in_ios at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_ios-6.3.0\
+[   +1 ms] Found plugin google_sign_in_android at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\google_sign_in_android-7.2.10\
+[   +9 ms] Found plugin firebase_storage at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-13.2.0\
+[   +1 ms] Found plugin firebase_storage_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage_web-3.11.4\
+[   +2 ms] Found plugin firebase_core at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-4.6.0\
+[   +1 ms] Found plugin firebase_core_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core_web-3.5.1\
+[   +2 ms] Found plugin firebase_database at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database-12.2.0\
+[   +1 ms] Found plugin firebase_database_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_database_web-0.2.7+5\
+[   +2 ms] Found plugin firebase_auth at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-6.3.0\
+[   +1 ms] Found plugin firebase_auth_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth_web-6.1.4\
+[   +3 ms] Found plugin cloud_firestore at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-6.2.0\
+[   +1 ms] Found plugin cloud_firestore_web at C:\Users\yashw\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore_web-5.2.0\
+[  +12 ms] Generating E:\StudioProjects\espensive_manager\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +4 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[ +108 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +130 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14787801-b1163.94)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14787801-b1163.94, mixed mode)
+[   +1 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +121 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14787801-b1163.94)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14787801-b1163.94, mixed mode)
+[   +8 ms] Top-level Gradle build file not found, skipping migration of task "clean".
+[   +2 ms] executing: C:\Program Files\Microsoft\openjdk-26_windows-x64_bin\jdk-26\bin\java --version
+[  +85 ms] Exit code 0 from: C:\Program Files\Microsoft\openjdk-26_windows-x64_bin\jdk-26\bin\java --version
+[        ] openjdk 26 2026-03-17
+           OpenJDK Runtime Environment (build 26+35-2893)
+           OpenJDK 64-Bit Server VM (build 26+35-2893, mixed mode, sharing)
+[   +1 ms] Version of Java is different than impacted version, no migration attempted.
+[  +12 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[  +10 ms] Using gradle from E:\StudioProjects\espensive_manager\android\gradlew.bat.
+[   +9 ms] LocalFile: 'E:\StudioProjects\espensive_manager\android\build.gradle.kts' doesn't provide an AGP version. Checking settings.
+[   +1 ms] LocalFile: 'E:\StudioProjects\espensive_manager\android\settings.gradle.kts' provides AGP version: 8.9.1
+[  +20 ms] Running Gradle task 'assembleRelease'...
+[   +1 ms] executing: [E:\StudioProjects\espensive_manager\android/] E:\StudioProjects\espensive_manager\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm,android-arm64,android-x64 -Ptarget=lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuNDEuMg==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049OTA2NzNhNGVlZg==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NmMwYmFhZWJmNw==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMS4w -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=true assembleRelease
+[ +925 ms] WARNING: A restricted method in java.lang.System has been called
+[   +2 ms] WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/yashw/.gradle/wrapper/dists/gradle-8.12-all/ejduaidbjup3bmmkhw3rie4zb/gradle-8.12/lib/native-platform-0.22-milestone-27.jar)
+[        ] WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+[        ] WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[   +1 ms] Initialized native services in: C:\Users\yashw\.gradle\native
+[        ] Initialized jansi services in: C:\Users\yashw\.gradle\native
+[ +119 ms] Welcome to Gradle 8.12!
+[        ] Here are the highlights of this release:
+[        ]  - Enhanced error and warning reporting with the Problems API
+[        ]  - File-system watching support on Alpine Linux
+[        ]  - Build and test Swift 6 libraries and apps
+[        ] For more details see https://docs.gradle.org/8.12/release-notes.html
+[ +224 ms] FAILURE: Build failed with an exception.
+[        ] * What went wrong:
+[        ] The supplied javaHome seems to be invalid. I cannot find the java executable. Tried location: D:\Program Files\Android\Android Studio\jbr\bin\java.exe
+[        ] * Try:
+[        ] > Run with --debug option to get more log output.
+[        ] > Run with --scan to get full insights.
+[        ] > Get more help at https://help.gradle.org.
+[        ] * Exception is:
+[        ] org.gradle.internal.jvm.JavaHomeException: The supplied javaHome seems to be invalid. I cannot find the java executable. Tried location: D:\Program Files\Android\Android Studio\jbr\bin\java.exe
+[        ] 	at org.gradle.internal.jvm.Jvm.findExecutable(Jvm.java:187)
+[        ] 	at org.gradle.internal.jvm.Jvm.getJavaExecutable(Jvm.java:212)
+[        ] 	at org.gradle.internal.jvm.Jvm.forHome(Jvm.java:115)
+[        ] 	at org.gradle.launcher.daemon.context.DaemonCompatibilitySpec.jvmCompatible(DaemonCompatibilitySpec.java:82)
+[        ] 	at org.gradle.launcher.daemon.context.DaemonCompatibilitySpec.whyUnsatisfied(DaemonCompatibilitySpec.java:42)
+[        ] 	at org.gradle.launcher.daemon.context.DaemonCompatibilitySpec.isSatisfiedBy(DaemonCompatibilitySpec.java:37)
+[        ] 	at org.gradle.launcher.daemon.context.DaemonCompatibilitySpec.isSatisfiedBy(DaemonCompatibilitySpec.java:27)
+[        ] 	at org.gradle.launcher.daemon.client.DefaultDaemonConnector.getCompatibleDaemons(DefaultDaemonConnector.java:189)
+[        ] 	at org.gradle.launcher.daemon.client.DefaultDaemonConnector.connectToIdleDaemon(DefaultDaemonConnector.java:159)
+[        ] 	at org.gradle.launcher.daemon.client.DefaultDaemonConnector.connect(DefaultDaemonConnector.java:127)
+[        ] 	at org.gradle.launcher.daemon.client.DaemonClient.execute(DaemonClient.java:150)
+[        ] 	at org.gradle.launcher.daemon.client.DaemonClient.execute(DaemonClient.java:97)
+[        ] 	at org.gradle.launcher.cli.RunBuildAction.run(RunBuildAction.java:56)
+[        ] 	at org.gradle.internal.Actions$RunnableActionAdapter.execute(Actions.java:167)
+[        ] 	at org.gradle.launcher.cli.DefaultCommandLineActionFactory$ParseAndBuildAction.execute(DefaultCommandLineActionFactory.java:370)
+[        ] 	at org.gradle.launcher.cli.DefaultCommandLineActionFactory$ParseAndBuildAction.execute(DefaultCommandLineActionFactory.java:334)
+[        ] 	at org.gradle.launcher.cli.DebugLoggerWarningAction.execute(DebugLoggerWarningAction.java:74)
+[        ] 	at org.gradle.launcher.cli.DebugLoggerWarningAction.execute(DebugLoggerWarningAction.java:30)
+[        ] 	at org.gradle.launcher.cli.WelcomeMessageAction.execute(WelcomeMessageAction.java:97)
+[        ] 	at org.gradle.launcher.cli.WelcomeMessageAction.execute(WelcomeMessageAction.java:40)
+[        ] 	at org.gradle.launcher.cli.NativeServicesInitializingAction.execute(NativeServicesInitializingAction.java:50)
+[        ] 	at org.gradle.launcher.cli.NativeServicesInitializingAction.execute(NativeServicesInitializingAction.java:27)
+[        ] 	at org.gradle.launcher.cli.ExceptionReportingAction.execute(ExceptionReportingAction.java:41)
+[        ] 	at org.gradle.launcher.cli.ExceptionReportingAction.execute(ExceptionReportingAction.java:26)
+[        ] 	at org.gradle.launcher.cli.DefaultCommandLineActionFactory$WithLogging.execute(DefaultCommandLineActionFactory.java:482)
+[        ] 	at org.gradle.launcher.Main.doAction(Main.java:35)
+[        ] 	at org.gradle.launcher.bootstrap.EntryPoint.run(EntryPoint.java:52)
+[        ] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+[        ] 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+[        ] 	at org.gradle.launcher.bootstrap.ProcessBootstrap.runNoExit(ProcessBootstrap.java:72)
+[        ] 	at org.gradle.launcher.bootstrap.ProcessBootstrap.run(ProcessBootstrap.java:39)
+[        ] 	at org.gradle.launcher.GradleMain.main(GradleMain.java:31)
+[        ] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+[        ] 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+[        ] 	at org.gradle.wrapper.BootstrapMainStarter.start(BootstrapMainStarter.java:30)
+[        ] 	at org.gradle.wrapper.WrapperExecutor.execute(WrapperExecutor.java:129)
+[        ] 	at org.gradle.wrapper.GradleWrapperMain.main(GradleWrapperMain.java:61)
+[  +25 ms] Running Gradle task 'assembleRelease'... (completed in 1,310ms)
+[  +41 ms] "flutter apk" took 2,451ms.
+[  +99 ms] Gradle task assembleRelease failed with exit code 1
+[        ] 
+           #0      throwToolExit (package:flutter_tools/src/base/common.dart:34:3)
+           #1      AndroidGradleBuilder.buildGradleApp (package:flutter_tools/src/android/gradle.dart:592:7)
+           <asynchronous suspension>
+           #2      AndroidGradleBuilder.buildApk (package:flutter_tools/src/android/gradle.dart:234:5)
+           <asynchronous suspension>
+           #3      BuildApkCommand.runCommand (package:flutter_tools/src/commands/build_apk.dart:131:5)
+           <asynchronous suspension>
+           #4      FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1590:27)
+           <asynchronous suspension>
+           #5      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #6      CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+           <asynchronous suspension>
+           #7      FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+           <asynchronous suspension>
+           #8      AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #9      FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+           <asynchronous suspension>
+           #10     FlutterCommandRunner.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:307:33)
+           <asynchronous suspension>
+           #11     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+           <asynchronous suspension>
+           #12     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+           <asynchronous suspension>
+           #13     main (package:flutter_tools/executable.dart:103:3)
+           <asynchronous suspension>
+
+
+[        ] Running 1 shutdown hook
+[   +2 ms] Shutdown hooks complete
+[ +138 ms] exiting with code 1

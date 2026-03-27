@@ -216,7 +216,7 @@ class _AddTransactionPageState extends State<AddTransactionPage> {
                     }
                   }
 
-                  Get.back(); // Return to list after saving/updating
+                  Get.offAllNamed('/bottomnav'); // Return to home screen after saving/updating
                 },
               );
             }),

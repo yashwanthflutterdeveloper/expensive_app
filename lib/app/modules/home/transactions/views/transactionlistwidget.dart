@@ -101,9 +101,9 @@ class TransactionListHeader extends StatelessWidget {
             width: 40,
             height: 35,
             decoration: BoxDecoration(
-              color: const Color(0xffF5F6F7),
+              color: Get.isDarkMode ? Colors.grey[850] : const Color(0xffF5F6F7),
               borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: const Color(0xffB0B8BF), width: 0.8),
+              border: Border.all(color: Get.isDarkMode ? Colors.white24 : const Color(0xffB0B8BF), width: 0.8),
             ),
             child: Padding(
               padding: const EdgeInsets.all(8),
@@ -138,7 +138,7 @@ class TransactionList extends StatelessWidget {
           contentPadding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
           leading: SvgPicture.asset(iconPath, width: 35, height: 35),
           title: Text(tx.title, style: const TextStyle(fontWeight: FontWeight.bold)),
-          subtitle: Text(formattedDate, style: const TextStyle(color: Color(0xFF6B7580))),
+          subtitle: Text(formattedDate, style: TextStyle(color: Get.isDarkMode ? Colors.white60 : const Color(0xFF6B7580))),
           trailing: Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
@@ -209,7 +209,7 @@ class FullScreenTransactionPage extends StatelessWidget {
             return ListTile(
               leading: SvgPicture.asset(iconPath, width: 35, height: 35),
               title: Text(tx.title, style: const TextStyle(fontWeight: FontWeight.bold)),
-              subtitle: Text(formattedDate, style: const TextStyle(color: Color(0xFF6B7580))),
+              subtitle: Text(formattedDate, style: TextStyle(color: Get.isDarkMode ? Colors.white60 : const Color(0xFF6B7580))),
               trailing: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
@@ -230,7 +230,7 @@ class FullScreenTransactionPage extends StatelessWidget {
                     icon: const Icon(Icons.more_horiz),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     onSelected: (value) => _handlePopupSelection(value, tx, context),
-                    itemBuilder: (context) => const [
+                    itemBuilder: (context) => [
                       PopupMenuItem(value: 'edit', child: Row(children: [Icon(Icons.edit, color: Colors.blue), SizedBox(width: 8), Text("Edit")])),
                       PopupMenuItem(value: 'delete', child: Row(children: [Icon(Icons.delete, color: Colors.red), SizedBox(width: 8), Text("Delete")])),
                     ],

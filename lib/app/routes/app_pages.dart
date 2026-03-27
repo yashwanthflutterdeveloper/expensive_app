@@ -1,5 +1,6 @@
-// app_pages.dart
 import 'package:espensive_manager/app/modules/home/savings_page/widgets/AddTransaction_Page.dart';
+import 'package:espensive_manager/app/modules/profile_settings/bindings/profile_settings_binding.dart';
+import 'package:espensive_manager/app/modules/auth/views/signup_page.dart';
 import 'package:espensive_manager/app/modules/home/savings_page/widgets/addincome_saving_page.dart';
 import 'package:get/get.dart';
 import '../modules/home/savings_page/widgets/addexpense_saving_page.dart';
@@ -52,6 +53,11 @@ class AppPages {
       binding: AuthBinding(),
     ),
     GetPage(
+      name: AppRoutes.signup,
+      page: () => const SignupPage(),
+      binding: AuthBinding(),
+    ),
+    GetPage(
       name: AppRoutes.bottomNav,  // standardized
       page: () => BottomNavScreen(),
       bindings: [
@@ -64,6 +70,7 @@ class AppPages {
         GoalsDisplayBindings(),
         ReminderDisplayBindings(),
         ReminderPageBindings(),
+        ProfileSettingsBinding(),
       ],
     ),
 

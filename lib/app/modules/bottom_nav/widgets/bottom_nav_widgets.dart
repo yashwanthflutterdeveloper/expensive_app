@@ -3,7 +3,7 @@ import 'package:espensive_manager/app/modules/bottom_nav/controllers/bottom_nav_
 import 'package:espensive_manager/app/modules/home/notification/controllers/notification_controller.dart';
 import 'package:espensive_manager/app/modules/home/notification/views/notification_list_widget.dart';
 import 'package:espensive_manager/app/modules/home/views/home_page.dart';
-import 'package:espensive_manager/app/modules/reminderdisplay/view/reminderdisplay_view.dart';
+import 'package:espensive_manager/app/modules/profile_settings/views/profile_settings_view.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
@@ -24,7 +24,7 @@ class BottomNavScreen extends StatelessWidget {
     GoalsPage(),
     AddGoalPage(),
     NotificationPage(),
-    ReminderDashboardPage()
+    ProfileSettingsView()
   ];
 
   @override

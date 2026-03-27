@@ -18,8 +18,11 @@ Widget budgetCard() {
 
     // ✅ 2. Get total savings safely (from dashboard controller)
     // Get total savings from TopDashboardController
-
-    double totalSavings = topDashboardController.cards.isNotEmpty ? double.parse(topDashboardController.cards.last.amount.substring(1)) : 0.0;
+    double totalSavings = 0.0;
+    if (topDashboardController.cards.isNotEmpty) {
+      final amountString = topDashboardController.cards.last.amount.replaceAll(RegExp(r'[^0-9.-]'), '');
+      totalSavings = double.tryParse(amountString) ?? 0.0;
+    }
 
     // ✅ 3. Calculate progress (0.0 to 1.0)
     double progress =
@@ -34,11 +37,11 @@ Widget budgetCard() {
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: Get.isDarkMode ? Colors.grey[850] : Colors.white,
         borderRadius: BorderRadius.circular(20),
         boxShadow: [
           BoxShadow(
-            color: Colors.grey.withOpacity(0.3),
+            color: Get.isDarkMode ? Colors.black54 : Colors.grey.withOpacity(0.3),
             blurRadius: 15,
             spreadRadius: 5,
           ),
@@ -50,7 +53,7 @@ Widget budgetCard() {
           // 🗓 Month Header
           Row(
             children: [
-              const Icon(Icons.calendar_month_rounded, color: Colors.black54),
+              Icon(Icons.calendar_month_rounded, color: Get.isDarkMode ? Colors.white70 : Colors.black54),
               const SizedBox(width: 10),
               Text(
                 currentMonth,
@@ -94,7 +97,7 @@ Widget budgetCard() {
           LinearPercentIndicator(
             lineHeight: 50.0,
             percent: progress.isNaN ? 0.0 : progress,
-            progressColor: progress >= 1.0 ? Colors.black : Colors.blue,
+            progressColor: progress >= 1.0 ? (Get.isDarkMode ? Colors.white : Colors.black) : Colors.blue,
             animation: true,
             barRadius: const Radius.circular(10),
             center: Text(
@@ -110,8 +113,8 @@ Widget budgetCard() {
           const SizedBox(height: 6),
           Text(
             "Progress: ${(progress * 100).toStringAsFixed(1)}%",
-            style: const TextStyle(
-                fontSize: 14, fontWeight: FontWeight.bold, color: Colors.black54),
+            style: TextStyle(
+                fontSize: 14, fontWeight: FontWeight.bold, color: Get.isDarkMode ? Colors.white70 : Colors.black54),
           ),
         ],
       ),

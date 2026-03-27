@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:get/get.dart';
 
 class WeekCalendarWidget extends StatefulWidget {
   final ValueChanged<String> onDateSelected; // callback
@@ -51,8 +52,8 @@ class _WeekCalendarWidgetState extends State<WeekCalendarWidget> {
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(20),
-        boxShadow: [BoxShadow(blurRadius: 30,spreadRadius: 15, color: Colors.grey.withOpacity(0.5))],
-        color: Colors.white,
+        boxShadow: [BoxShadow(blurRadius: 30,spreadRadius: 15, color: Get.isDarkMode ? Colors.black26 : Colors.grey.withOpacity(0.5))],
+        color: Get.isDarkMode ? Colors.grey[850] : Colors.white,
       ),
       child: Column(
         children: [
@@ -92,7 +93,7 @@ class _WeekCalendarWidgetState extends State<WeekCalendarWidget> {
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.w500,
-                          color: isSameMonth ? Colors.black : Colors.grey,
+                          color: isSameMonth ? (Get.isDarkMode ? Colors.white : Colors.black) : Colors.grey,
                         ),
                       ),
                       const SizedBox(height: 10),
@@ -106,7 +107,7 @@ class _WeekCalendarWidgetState extends State<WeekCalendarWidget> {
                             fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                             color: isSelected
                                 ? Colors.white
-                                : (isSameMonth ? Colors.black : Colors.grey),
+                                : (isSameMonth ? (Get.isDarkMode ? Colors.white : Colors.black) : Colors.grey),
                           ),
                         ),
                       ),

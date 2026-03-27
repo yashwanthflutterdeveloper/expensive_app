@@ -1,5 +1,6 @@
 import 'dart:ui'; // For ImageFilter
 import 'package:espensive_manager/app/modules/goalspage/views/goals_dispaly_page.dart';
+import 'package:espensive_manager/app/modules/goalspage/controllers/goals_display_controller.dart';
 import 'package:espensive_manager/app/routes/app_routes.dart';
 import 'package:espensive_manager/app/widgets/costom_text_field.dart';
 import 'package:flutter/material.dart';
@@ -15,7 +16,7 @@ class AddGoalPage extends StatefulWidget {
 }
 
 class _AddGoalPageState extends State<AddGoalPage> {
-  final GoalController controller = Get.find<GoalController>();
+  final GoalController controller = Get.isRegistered<GoalController>() ? Get.find<GoalController>() : Get.put(GoalController());
 
   final titleController = TextEditingController();
   final amountController = TextEditingController();
@@ -106,9 +107,9 @@ class _AddGoalPageState extends State<AddGoalPage> {
                     width: double.infinity,
                     padding: const EdgeInsets.symmetric(vertical: 6),
                     decoration: BoxDecoration(
-                      color: Colors.white.withOpacity(1),
+                      color: context.theme.cardColor.withOpacity(0.8),
                       borderRadius: BorderRadius.circular(20),
-                      border: Border.all(color: Colors.white.withOpacity(0.6)),
+                      border: Border.all(color: Get.isDarkMode ? Colors.white24 : Colors.grey.withOpacity(0.3)),
                     ),
                     child: DropdownButtonFormField<String>(
                       borderRadius: BorderRadius.circular(20),
@@ -133,7 +134,7 @@ class _AddGoalPageState extends State<AddGoalPage> {
                       decoration: InputDecoration(
                         contentPadding: EdgeInsets.symmetric(horizontal: 12, vertical: 14),
                         labelText: "Contribution Type",
-                        labelStyle: TextStyle(fontSize: 14, color: Colors.black87),
+                        labelStyle: TextStyle(fontSize: 14, color: Get.isDarkMode ? Colors.white70 : Colors.black87),
                         border: OutlineInputBorder(
                           borderRadius: BorderRadius.circular(12),
                         ),
@@ -181,6 +182,9 @@ class _AddGoalPageState extends State<AddGoalPage> {
                       contributionType,
                       selectedDate,
                     );
+                    if (Get.isRegistered<GoalsDisplayController>()) {
+                       Get.find<GoalsDisplayController>().loadGoals();
+                    }
                    Navigator.push(context, MaterialPageRoute(builder: (context) =>GoalsPage()));
                   }
                 },

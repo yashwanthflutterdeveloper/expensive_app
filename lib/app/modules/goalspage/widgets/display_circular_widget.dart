@@ -60,8 +60,14 @@ class SavingsProgressWidget extends StatelessWidget {
   }
 
   double getSavingsPercent() {
-    final totalSaved = dashboardController.cards[2].amount.replaceAll("₹", "");
+    if (dashboardController.cards.length < 3) return 0.0;
+    final amountString = dashboardController.cards[2].amount.replaceAll(RegExp(r'[^0-9.-]'), '');
+    final totalSaved = double.tryParse(amountString) ?? 0.0;
     final totalGoal = goalsController.totalGoal;
-    return totalGoal == 0 ? 0 : (double.parse(totalSaved) / totalGoal).clamp(0, 1);
+    if (totalGoal == 0) return 0.0;
+    
+    double percent = (totalSaved / totalGoal);
+    if (percent.isNaN || percent.isInfinite) return 0.0;
+    return percent.clamp(0.0, 1.0);
   }
 }
